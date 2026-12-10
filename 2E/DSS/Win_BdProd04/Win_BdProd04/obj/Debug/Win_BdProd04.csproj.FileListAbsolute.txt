@@ -1,0 +1,17 @@
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\Win_BdProd04.exe.config
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\Win_BdProd04.exe
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\Win_BdProd04.pdb
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\MySql.Data.dll
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\System.Memory.dll
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\System.Numerics.Vectors.dll
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\System.Buffers.dll
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\bin\Debug\MySql.Data.xml
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.csproj.AssemblyReference.cache
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.FrmBdProd04.resources
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.Properties.Resources.resources
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.csproj.GenerateResource.cache
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.csproj.CoreCompileInputs.cache
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdPr.B391FF72.Up2Date
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.exe
+D:\TRABALHO DSS 04092025\Win_BdProd04\Win_BdProd04\obj\Debug\Win_BdProd04.pdb

@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\PWE\\Web_Atividadepwe811\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCD95D00-F316-452E-823A-2911AC62E854}|Web_Atividadepwe811\\Web_Atividadepwe811.csproj|d:\\2e\\pwe\\web_atividadepwe811\\web_atividadepwe811\\pesquisarprodutos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCD95D00-F316-452E-823A-2911AC62E854}|Web_Atividadepwe811\\Web_Atividadepwe811.csproj|solutionrelative:web_atividadepwe811\\pesquisarprodutos.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCD95D00-F316-452E-823A-2911AC62E854}|Web_Atividadepwe811\\Web_Atividadepwe811.csproj|D:\\2E\\PWE\\Web_Atividadepwe811\\web_atividadepwe811\\pesquisarprodutos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{CCD95D00-F316-452E-823A-2911AC62E854}|Web_Atividadepwe811\\Web_Atividadepwe811.csproj|solutionrelative:web_atividadepwe811\\pesquisarprodutos.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PesquisarProdutos.aspx.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Atividadepwe811\\Web_Atividadepwe811\\PesquisarProdutos.aspx.cs",
+              "RelativeDocumentMoniker": "Web_Atividadepwe811\\PesquisarProdutos.aspx.cs",
+              "ToolTip": "D:\\2E\\PWE\\Web_Atividadepwe811\\Web_Atividadepwe811\\PesquisarProdutos.aspx.cs",
+              "RelativeToolTip": "Web_Atividadepwe811\\PesquisarProdutos.aspx.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwEgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T13:33:46.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PesquisarProdutos.aspx",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Atividadepwe811\\Web_Atividadepwe811\\PesquisarProdutos.aspx",
+              "RelativeDocumentMoniker": "Web_Atividadepwe811\\PesquisarProdutos.aspx",
+              "ToolTip": "D:\\2E\\PWE\\Web_Atividadepwe811\\Web_Atividadepwe811\\PesquisarProdutos.aspx",
+              "RelativeToolTip": "Web_Atividadepwe811\\PesquisarProdutos.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-23T14:32:32.992Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

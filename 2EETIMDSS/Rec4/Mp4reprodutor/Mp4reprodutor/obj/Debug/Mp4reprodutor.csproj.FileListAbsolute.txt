@@ -1,0 +1,15 @@
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\bin\Debug\Mp4reprodutor.exe.config
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\bin\Debug\Mp4reprodutor.exe
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\bin\Debug\Mp4reprodutor.pdb
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\bin\Debug\Interop.WMPLib.dll
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\bin\Debug\AxInterop.WMPLib.dll
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.csproj.AssemblyReference.cache
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Interop.WMPLib.dll
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\AxInterop.WMPLib.dll
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.csproj.ResolveComReference.cache
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.Form1.resources
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.Properties.Resources.resources
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.csproj.GenerateResource.cache
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.csproj.CoreCompileInputs.cache
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.exe
+D:\2E\DSS\Mp4reprodutor\Mp4reprodutor\obj\Debug\Mp4reprodutor.pdb

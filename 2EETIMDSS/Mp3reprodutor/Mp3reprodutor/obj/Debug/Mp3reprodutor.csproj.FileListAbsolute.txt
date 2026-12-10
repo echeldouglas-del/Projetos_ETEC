@@ -1,0 +1,15 @@
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Interop.WMPLib.dll
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\AxInterop.WMPLib.dll
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.csproj.ResolveComReference.cache
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.inicio.resources
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.Properties.Resources.resources
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\bin\Debug\Mp3reprodutor.exe.config
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\bin\Debug\Mp3reprodutor.exe
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\bin\Debug\Mp3reprodutor.pdb
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\bin\Debug\Interop.WMPLib.dll
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\bin\Debug\AxInterop.WMPLib.dll
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.exe
+D:\2E\2EETIMDSS\Mp3reprodutor\Mp3reprodutor\obj\Debug\Mp3reprodutor.pdb

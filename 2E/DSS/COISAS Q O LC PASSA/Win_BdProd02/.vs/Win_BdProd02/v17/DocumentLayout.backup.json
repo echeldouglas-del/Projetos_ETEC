@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|c:\\users\\user\\desktop\\lc\\trabalho\\banco de dados\\win_bdprod02\\win_bdprod02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|solutionrelative:win_bdprod02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|c:\\users\\user\\desktop\\lc\\trabalho\\banco de dados\\win_bdprod02\\win_bdprod02\\frmbdprod02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|solutionrelative:win_bdprod02\\frmbdprod02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|c:\\users\\user\\desktop\\lc\\trabalho\\banco de dados\\win_bdprod02\\win_bdprod02\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|solutionrelative:win_bdprod02\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|c:\\users\\user\\desktop\\lc\\trabalho\\banco de dados\\win_bdprod02\\win_bdprod02\\frmbdprod02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FB37E1B7-A9B2-47B4-8C8C-6BA287B45F89}|Win_BdProd02\\Win_BdProd02.csproj|solutionrelative:win_bdprod02\\frmbdprod02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmBdProd02.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\FrmBdProd02.cs",
+              "RelativeDocumentMoniker": "Win_BdProd02\\FrmBdProd02.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\FrmBdProd02.cs",
+              "RelativeToolTip": "Win_BdProd02\\FrmBdProd02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:55:12.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassProduto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\ClassProduto.cs",
+              "RelativeDocumentMoniker": "Win_BdProd02\\ClassProduto.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\ClassProduto.cs",
+              "RelativeToolTip": "Win_BdProd02\\ClassProduto.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:54:56.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Win_BdProd02\\ClassBanco.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\ClassBanco.cs",
+              "RelativeToolTip": "Win_BdProd02\\ClassBanco.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:51:00.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmBdProd02.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\FrmBdProd02.cs",
+              "RelativeDocumentMoniker": "Win_BdProd02\\FrmBdProd02.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\LC\\TRABALHO\\BANCO DE DADOS\\Win_BdProd02\\Win_BdProd02\\FrmBdProd02.cs [Design]",
+              "RelativeToolTip": "Win_BdProd02\\FrmBdProd02.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T15:13:23.453Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nimbus Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="stylesheet" href="../CSS/dashboard.css">
+        <script src="../JS/script.js"></script>
+    <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.className = 'dark';
+      } catch (e) {}
+    })();
+    </script>
+    <script defer src="../JS/dashboard.js"></script>
+    <link rel="icon" href="../ASSETS/nimbus logo1.png">
+    <meta name="description" content="Área autenticada do Nimbus com visão geral, projetos, equipes e gamificação.">
+</head>
+<body>
+    <header class="dash-header">
+        <div class="dash-header-left">
+            <div class="dash-logo">
+                <figure><img src="../ASSETS/nimbus logo1.png" alt="Logo Nimbus"></figure>
+            </div>
+            <span class="dash-logo-text">Nimbus</span>
+        </div>
+        <div class="dash-header-right">
+            <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+                <svg class="sun-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="m12 2 0 2"/>
+                    <path d="m12 20 0 2"/>
+                    <path d="m20 12 2 0"/>
+                    <path d="m2 12 2 0"/>
+                    <path d="m17.7 4.3 1.4 1.4"/>
+                    <path d="m4.9 19.1 1.4 1.4"/>
+                    <path d="m17.7 19.7 1.4-1.4"/>
+                    <path d="m4.9 4.9 1.4-1.4"/>
+                </svg>
+                <svg class="moon-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+                </svg>
+            </button>
+            <div class="streak-pill" title="Ofensiva diária">
+                <span class="streak-icon">🔥</span>
+                <span class="streak-count">12</span>
+                <div class="lives">
+                    <span class="life full">❤</span>
+                    <span class="life full">❤</span>
+                    <span class="life half">❤</span>
+                </div>
+            </div>
+            <button class="btn btn-outline" id="lang-toggle-dash" data-i18n="nav.language">Trocar idioma</button>
+            <button class="user-pill" id="userMenuBtn">
+                <span class="avatar-mini">PS</span>
+                <span class="user-name">@exemplo</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="dash-layout">
+        <aside class="dash-sidebar">
+            <nav class="sidebar-nav">
+                <button class="sidebar-item active" data-i18n="dash.sidebar.overview">Visão Geral</button>
+                <button class="sidebar-item" data-i18n="dash.sidebar.agenda">Agenda</button>
+                <button class="sidebar-item" data-i18n="dash.sidebar.teams">Equipes</button>
+                <button class="sidebar-item" data-i18n="dash.sidebar.gamification">Gamificação</button>
+                <button class="sidebar-item" data-i18n="dash.sidebar.projects">Projetos</button>
+                <button class="sidebar-item" data-i18n="dash.sidebar.library">Biblioteca</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="sidebar-item small">🌐 <span data-i18n="nav.language">Trocar idioma</span></button>
+                <button class="sidebar-item small" data-i18n="dash.sidebar.settings">⚙ Configurações</button>
+                <button class="sidebar-item small" id="logout" data-i18n="dash.sidebar.logout">Sair</button>
+            </div>
+        </aside>
+
+        <main class="dash-main">
+            <div class="widgets-grid">
+                <section class="widget projects-widget">
+                    <header class="widget-header">
+                        <h4 data-i18n="dash.widget.projects.title">Projetos</h4>
+                        <span class="widget-sub" data-i18n="dash.widget.projects.sub">Resumo rápido</span>
+                    </header>
+                    <div class="projects-list">
+                        <div class="project-card">
+                            <div class="project-meta">
+                                <span class="project-name">Site Marketing</span>
+                                <span class="project-deadline">Entrega: 20/10</span>
+                            </div>
+                            <div class="project-progress">
+                                <div class="progress-bar"><span style="width: 72%"></span></div>
+                                <span class="progress-label">72%</span>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-meta">
+                                <span class="project-name">App Mobile</span>
+                                <span class="project-deadline">Entrega: 05/11</span>
+                            </div>
+                            <div class="project-progress">
+                                <div class="progress-bar"><span style="width: 38%"></span></div>
+                                <span class="progress-label">38%</span>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-meta">
+                                <span class="project-name">Dashboard Dados</span>
+                                <span class="project-deadline">Entrega: 29/10</span>
+                            </div>
+                            <div class="project-progress">
+                                <div class="progress-bar"><span style="width: 90%"></span></div>
+                                <span class="progress-label">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="widget streak-widget">
+                    <header class="widget-header">
+                        <h4 data-i18n="dash.widget.streak.title">Ofensiva</h4>
+                        <span class="widget-sub" data-i18n="dash.widget.streak.sub">Mantenha o hábito diário</span>
+                    </header>
+                    <div class="streak-body">
+                        <div class="streak-counter">
+                            <span class="streak-icon">🔥</span>
+                            <div>
+                                <div class="streak-count-lg">12 dias</div>
+                                <div class="streak-tip">+1 por dia concluído</div>
+                            </div>
+                        </div>
+                        <div class="lives-row">
+                            <span class="life-chip full">❤</span>
+                            <span class="life-chip full">❤</span>
+                            <span class="life-chip empty">❤</span>
+                            <div class="life-meter">
+                                <div class="life-bar" style="width: 66%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="widget teams-widget">
+                    <header class="widget-header">
+                        <h4 data-i18n="dash.widget.teams.title">Equipes</h4>
+                        <span class="widget-sub" data-i18n="dash.widget.teams.sub">Recentes</span>
+                    </header>
+                    <ul class="team-feed">
+                        <li>
+                            <span class="feed-badge">@ana</span>
+                            Comentou em "Site Marketing"
+                            <span class="feed-time">há 2h</span>
+                        </li>
+                        <li>
+                            <span class="feed-badge">@joao</span>
+                            Enviou tarefa "Layout mobile"
+                            <span class="feed-time">há 4h</span>
+                        </li>
+                        <li>
+                            <span class="feed-badge">@bia</span>
+                            Criou projeto "Campanha Q4"
+                            <span class="feed-time">ontem</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="widget gamified-widget">
+                    <header class="widget-header">
+                        <h4 data-i18n="dash.widget.profile.title">Perfil</h4>
+                        <span class="widget-sub" data-i18n="dash.widget.profile.sub">Resumo de progresso</span>
+                    </header>
+                    <div class="gamified-body">
+                        <div class="avatar">
+                            <div class="avatar-face"></div>
+                        </div>
+                        <div class="stats">
+                            <div class="level-row">
+                                <span class="lvl-diamond" title="Nível">LVL</span>
+                                <div class="exp-bar"><span style="width: 45%"></span></div>
+                                <span class="exp-label">45%</span>
+                            </div>
+                            <div class="hp-row">
+                                <span class="hp-heart">❤</span>
+                                <div class="hp-bar"><span style="width: 80%"></span></div>
+                            </div>
+                            <div class="gold-row">
+                                <span class="gold-icon">🪙</span>
+                                <span class="gold-value">1.250 GOLD</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+

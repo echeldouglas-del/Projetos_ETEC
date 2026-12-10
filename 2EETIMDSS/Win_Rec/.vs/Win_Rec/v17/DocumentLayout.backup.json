@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\2EETIMDSS\\Win_Rec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|d:\\2e\\2eetimdss\\win_rec\\win_rec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|solutionrelative:win_rec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|d:\\2e\\2eetimdss\\win_rec\\win_rec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|solutionrelative:win_rec\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|d:\\2e\\2eetimdss\\win_rec\\win_rec\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBC9E9D-412A-434F-A590-2B695A24BCED}|Win_Rec\\Win_Rec.csproj|solutionrelative:win_rec\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_Rec\\Form1.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.cs*",
+              "RelativeToolTip": "Win_Rec\\Form1.cs*",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T10:51:12.276Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Win_Rec\\Form1.Designer.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.Designer.cs",
+              "RelativeToolTip": "Win_Rec\\Form1.Designer.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAqwNEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T11:35:36.177Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_Rec\\Form1.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Win_Rec\\Win_Rec\\Form1.cs [Design]*",
+              "RelativeToolTip": "Win_Rec\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T10:42:52.969Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

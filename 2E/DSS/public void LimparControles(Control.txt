@@ -1,0 +1,19 @@
+public void LimparControles(Control con)
+        {
+            foreach (Control caixa in con.Controls)
+            {
+                if (caixa is TextBox)
+                {
+                    ((TextBox)caixa).Clear();
+                }
+
+               /* if (caixa is MaskedTextBox)
+                {
+                    ((MaskedTextBox)caixa).Clear();
+                }*/
+                else
+                {
+                    LimparControles(caixa);
+                }
+            }
+        }

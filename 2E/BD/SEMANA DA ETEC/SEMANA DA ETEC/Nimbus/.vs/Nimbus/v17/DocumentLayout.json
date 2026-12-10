@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\nimbus\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\nimbus\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\nimbus\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\nimbus\\classusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\classusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|d:\\2e\\bd\\semana da etec\\semana da etec\\nimbus\\nimbus\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\cadastro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\nimbus\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|d:\\2e\\bd\\semana da etec\\semana da etec\\nimbus\\nimbus\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31B317CE-AC81-4709-A21F-27CC0D4ACD6A}|Nimbus\\Nimbus.csproj|solutionrelative:nimbus\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form2.cs",
+              "RelativeDocumentMoniker": "Nimbus\\Form2.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form2.cs [Design]",
+              "RelativeToolTip": "Nimbus\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:42:21.882Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form1.cs",
+              "RelativeDocumentMoniker": "Nimbus\\Form1.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form1.cs",
+              "RelativeToolTip": "Nimbus\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:31:10.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cadastro.cs",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Cadastro.cs",
+              "RelativeDocumentMoniker": "Nimbus\\Cadastro.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Cadastro.cs",
+              "RelativeToolTip": "Nimbus\\Cadastro.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAqwGsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:14:23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassUsuario.cs",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\ClassUsuario.cs",
+              "RelativeDocumentMoniker": "Nimbus\\ClassUsuario.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\ClassUsuario.cs",
+              "RelativeToolTip": "Nimbus\\ClassUsuario.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA5wBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:10:56.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Nimbus\\ClassBanco.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\ClassBanco.cs",
+              "RelativeToolTip": "Nimbus\\ClassBanco.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:10:33.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cadastro.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Cadastro.cs",
+              "RelativeDocumentMoniker": "Nimbus\\Cadastro.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Cadastro.cs [Design]",
+              "RelativeToolTip": "Nimbus\\Cadastro.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:09:00.758Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form1.cs",
+              "RelativeDocumentMoniker": "Nimbus\\Form1.cs",
+              "ToolTip": "D:\\2E\\BD\\SEMANA DA ETEC\\SEMANA DA ETEC\\Nimbus\\Nimbus\\Form1.cs [Design]",
+              "RelativeToolTip": "Nimbus\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:02:57.11Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

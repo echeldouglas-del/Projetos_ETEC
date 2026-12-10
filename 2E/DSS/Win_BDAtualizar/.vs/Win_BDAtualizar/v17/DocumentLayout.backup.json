@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\DSS\\Win_BDAtualizar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|d:\\2e\\dss\\win_bdatualizar\\win_bdatualizar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|solutionrelative:win_bdatualizar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|D:\\2E\\DSS\\Win_BDAtualizar\\win_bdatualizar\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|solutionrelative:win_bdatualizar\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|D:\\2E\\DSS\\Win_BDAtualizar\\win_bdatualizar\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|solutionrelative:win_bdatualizar\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|D:\\2E\\DSS\\Win_BDAtualizar\\win_bdatualizar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6849ECA7-49CF-40BC-BD16-8F9F46A26710}|Win_BDAtualizar\\Win_BDAtualizar.csproj|solutionrelative:win_bdatualizar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassProduto.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\ClassProduto.cs",
+              "RelativeDocumentMoniker": "Win_BDAtualizar\\ClassProduto.cs",
+              "ToolTip": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\ClassProduto.cs",
+              "RelativeToolTip": "Win_BDAtualizar\\ClassProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:04:10.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Win_BDAtualizar\\ClassBanco.cs",
+              "ToolTip": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\ClassBanco.cs",
+              "RelativeToolTip": "Win_BDAtualizar\\ClassBanco.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwD4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:03:55.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_BDAtualizar\\Form1.cs",
+              "ToolTip": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\Form1.cs",
+              "RelativeToolTip": "Win_BDAtualizar\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T12:00:13.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_BDAtualizar\\Form1.cs",
+              "ToolTip": "D:\\2E\\DSS\\Win_BDAtualizar\\Win_BDAtualizar\\Form1.cs [Design]",
+              "RelativeToolTip": "Win_BDAtualizar\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T11:47:44.026Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

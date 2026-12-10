@@ -1,0 +1,17 @@
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\Bd_02.exe.config
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\Bd_02.exe
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\Bd_02.pdb
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\System.Memory.dll
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\System.Numerics.Vectors.dll
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\System.Buffers.dll
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.csproj.AssemblyReference.cache
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.Form1.resources
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.Properties.Resources.resources
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.csproj.GenerateResource.cache
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.csproj.CoreCompileInputs.cache
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.csproj.Up2Date
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.exe
+D:\2E\DSS\Bd_02\Bd_02\obj\Debug\Bd_02.pdb
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\MySql.Data.dll
+D:\2E\DSS\Bd_02\Bd_02\bin\Debug\MySql.Data.xml

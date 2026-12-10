@@ -1,0 +1,10 @@
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\bin\Debug\Win_Rec.exe.config
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\bin\Debug\Win_Rec.exe
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\bin\Debug\Win_Rec.pdb
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.Form1.resources
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.Properties.Resources.resources
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.exe
+D:\2E\2EETIMDSS\Win_Rec\Win_Rec\obj\Debug\Win_Rec.pdb

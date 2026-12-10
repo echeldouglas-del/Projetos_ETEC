@@ -1,0 +1,17 @@
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\Win_BDAtualizar.exe.config
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\Win_BDAtualizar.exe
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\Win_BDAtualizar.pdb
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\MySql.Data.dll
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\System.Memory.dll
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\System.Numerics.Vectors.dll
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\System.Buffers.dll
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\bin\Debug\MySql.Data.xml
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.csproj.AssemblyReference.cache
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.Form1.resources
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.Properties.Resources.resources
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.csproj.GenerateResource.cache
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.csproj.CoreCompileInputs.cache
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAt.0F84614B.Up2Date
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.exe
+D:\2E\DSS\Win_BDAtualizar\Win_BDAtualizar\obj\Debug\Win_BDAtualizar.pdb

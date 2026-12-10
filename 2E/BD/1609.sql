@@ -1,0 +1,1 @@
+select nome, funcao from cadfun where FUNCAO in ('SECRETÁRIA', 'VENDEDORA');

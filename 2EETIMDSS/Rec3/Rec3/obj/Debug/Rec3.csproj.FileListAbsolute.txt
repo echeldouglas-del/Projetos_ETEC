@@ -1,0 +1,10 @@
+D:\2E\2EETIMDSS\Rec3\Rec3\bin\Debug\Rec3.exe.config
+D:\2E\2EETIMDSS\Rec3\Rec3\bin\Debug\Rec3.exe
+D:\2E\2EETIMDSS\Rec3\Rec3\bin\Debug\Rec3.pdb
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.Form1.resources
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.Properties.Resources.resources
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.exe
+D:\2E\2EETIMDSS\Rec3\Rec3\obj\Debug\Rec3.pdb

@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\PWE\\Webrevisao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E47C1490-AAB2-45C6-B594-9B1DC99D3488}|Webrevisao\\Webrevisao.csproj|d:\\2e\\pwe\\webrevisao\\webrevisao\\webformrevisao.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E47C1490-AAB2-45C6-B594-9B1DC99D3488}|Webrevisao\\Webrevisao.csproj|solutionrelative:webrevisao\\webformrevisao.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebFormRevisao.aspx",
+              "DocumentMoniker": "D:\\2E\\PWE\\Webrevisao\\Webrevisao\\WebFormRevisao.aspx",
+              "RelativeDocumentMoniker": "Webrevisao\\WebFormRevisao.aspx",
+              "ToolTip": "D:\\2E\\PWE\\Webrevisao\\Webrevisao\\WebFormRevisao.aspx*",
+              "RelativeToolTip": "Webrevisao\\WebFormRevisao.aspx*",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-29T17:01:03.029Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

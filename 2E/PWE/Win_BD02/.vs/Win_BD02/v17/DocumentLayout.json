@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\PWE\\Win_BD02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|D:\\2E\\PWE\\Win_BD02\\win_bd02\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|solutionrelative:win_bd02\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|D:\\2E\\PWE\\Win_BD02\\win_bd02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|solutionrelative:win_bd02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|d:\\2e\\pwe\\win_bd02\\win_bd02\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{997A0347-D4FE-4B94-94CA-1B2583998576}|Win_BD02\\Win_BD02.csproj|solutionrelative:win_bd02\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "Win_BD02\\WebForm1.aspx.cs",
+              "ToolTip": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\WebForm1.aspx.cs",
+              "RelativeToolTip": "Win_BD02\\WebForm1.aspx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:37:32.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Win_BD02\\ClassBanco.cs",
+              "ToolTip": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\ClassBanco.cs",
+              "RelativeToolTip": "Win_BD02\\ClassBanco.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:46:30.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Win_BD02\\WebForm1.aspx",
+              "ToolTip": "D:\\2E\\PWE\\Win_BD02\\Win_BD02\\WebForm1.aspx",
+              "RelativeToolTip": "Win_BD02\\WebForm1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-26T14:46:58.89Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

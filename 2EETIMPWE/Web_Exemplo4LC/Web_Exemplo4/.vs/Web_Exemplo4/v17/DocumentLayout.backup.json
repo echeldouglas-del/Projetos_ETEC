@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\web_exemplo4\\webformexemplo4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|solutionrelative:web_exemplo4\\webformexemplo4.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|d:\\2e\\2eetimpwe\\web_exemplo4lc\\web_exemplo4\\web_exemplo4\\webformrecebedados.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|solutionrelative:web_exemplo4\\webformrecebedados.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|d:\\2e\\2eetimpwe\\web_exemplo4lc\\web_exemplo4\\web_exemplo4\\webformrecebedados.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|solutionrelative:web_exemplo4\\webformrecebedados.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|d:\\2e\\2eetimpwe\\web_exemplo4lc\\web_exemplo4\\web_exemplo4\\webformexemplo4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{38BE9FB6-D47B-4C70-A7BD-EF125A49334C}|Web_Exemplo4\\Web_Exemplo4.csproj|solutionrelative:web_exemplo4\\webformexemplo4.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebFormRecebeDados.aspx.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormRecebeDados.aspx.cs",
+              "RelativeDocumentMoniker": "Web_Exemplo4\\WebFormRecebeDados.aspx.cs",
+              "ToolTip": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormRecebeDados.aspx.cs",
+              "RelativeToolTip": "Web_Exemplo4\\WebFormRecebeDados.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T16:31:37.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebFormExemplo4.aspx.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormExemplo4.aspx.cs",
+              "RelativeDocumentMoniker": "Web_Exemplo4\\WebFormExemplo4.aspx.cs",
+              "ToolTip": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormExemplo4.aspx.cs",
+              "RelativeToolTip": "Web_Exemplo4\\WebFormExemplo4.aspx.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwDgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T16:27:43.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebFormExemplo4.aspx",
+              "DocumentMoniker": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormExemplo4.aspx",
+              "RelativeDocumentMoniker": "Web_Exemplo4\\WebFormExemplo4.aspx",
+              "ToolTip": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormExemplo4.aspx",
+              "RelativeToolTip": "Web_Exemplo4\\WebFormExemplo4.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-22T14:13:54.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebFormRecebeDados.aspx",
+              "DocumentMoniker": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormRecebeDados.aspx",
+              "RelativeDocumentMoniker": "Web_Exemplo4\\WebFormRecebeDados.aspx",
+              "ToolTip": "D:\\2E\\2EETIMPWE\\Web_Exemplo4LC\\Web_Exemplo4\\Web_Exemplo4\\WebFormRecebeDados.aspx",
+              "RelativeToolTip": "Web_Exemplo4\\WebFormRecebeDados.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-22T14:12:58.455Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

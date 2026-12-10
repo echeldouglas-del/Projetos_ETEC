@@ -1,0 +1,17 @@
+/* Logico_1: */
+
+CREATE TABLE Gerente (
+    codigogerente INT PRIMARY KEY,
+    nome VARCHAR(45),
+    Departamento_codigo INT
+);
+
+CREATE TABLE Departamento (
+    codigo INT PRIMARY KEY,
+    Campo_1 VARCHAR(50),
+    codigogerente INT
+);
+ 
+ALTER TABLE Departamento ADD CONSTRAINT FK_Departamento_2
+    FOREIGN KEY (codigogerente)
+    REFERENCES Gerente (codigogerente);

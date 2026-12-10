@@ -1,0 +1,12 @@
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\bin\Debug\Janela MDI.exe.config
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\bin\Debug\Janela MDI.exe
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\bin\Debug\Janela MDI.pdb
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela MDI.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela_MDI.Form1.resources
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela_MDI.Properties.Resources.resources
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela MDI.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela MDI.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela MDI.exe
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela MDI.pdb
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela_MDI.Form2.resources
+D:\2E\2EETIMDSS\Janela MDI\Janela MDI\obj\Debug\Janela_MDI.Inicio.resources

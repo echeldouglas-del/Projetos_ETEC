@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|d:\\programa\u00E7\u00E3o- danilo\\aulas\\dss\\win_exemploaulaonline\\win_exemploaulaonline\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|solutionrelative:win_exemploaulaonline\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|d:\\programa\u00E7\u00E3o- danilo\\aulas\\dss\\win_exemploaulaonline\\win_exemploaulaonline\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|solutionrelative:win_exemploaulaonline\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|d:\\programa\u00E7\u00E3o- danilo\\aulas\\dss\\win_exemploaulaonline\\win_exemploaulaonline\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{084D2F4A-1AE0-44B3-8E21-5A0B9903F392}|Win_ExemploAulaOnline\\Win_ExemploAulaOnline.csproj|solutionrelative:win_exemploaulaonline\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Win_ExemploAulaOnline\\Form1.Designer.cs",
+              "ToolTip": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.Designer.cs",
+              "RelativeToolTip": "Win_ExemploAulaOnline\\Form1.Designer.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAvwM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T01:17:14.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_ExemploAulaOnline\\Form1.cs",
+              "ToolTip": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.cs",
+              "RelativeToolTip": "Win_ExemploAulaOnline\\Form1.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwCUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T01:11:45.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.cs",
+              "RelativeDocumentMoniker": "Win_ExemploAulaOnline\\Form1.cs",
+              "ToolTip": "D:\\Programa\u00E7\u00E3o- Danilo\\AULAS\\DSS\\Win_ExemploAulaOnline\\Win_ExemploAulaOnline\\Form1.cs [Design]",
+              "RelativeToolTip": "Win_ExemploAulaOnline\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T01:10:36.661Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

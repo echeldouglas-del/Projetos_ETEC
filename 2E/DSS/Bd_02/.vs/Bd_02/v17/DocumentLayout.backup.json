@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\DSS\\Bd_02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|D:\\2E\\DSS\\Bd_02\\bd_02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|solutionrelative:bd_02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|D:\\2E\\DSS\\Bd_02\\bd_02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|solutionrelative:bd_02\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|d:\\2e\\dss\\bd_02\\bd_02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|solutionrelative:bd_02\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|D:\\2E\\DSS\\Bd_02\\bd_02\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66970E6F-AD8E-43E5-9BDE-E324BB959549}|Bd_02\\Bd_02.csproj|solutionrelative:bd_02\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\alunoinfo\\AppData\\Local\\Temp\\.vsdbgsrc\\b0c33b145e25e816ae5d236756249d04311c3dfe65dd92a3a1f5fa4bdeaa4b55\\_SslStream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_SslStream.cs",
+              "DocumentMoniker": "C:\\Users\\alunoinfo\\AppData\\Local\\Temp\\.vsdbgsrc\\b0c33b145e25e816ae5d236756249d04311c3dfe65dd92a3a1f5fa4bdeaa4b55\\_SslStream.cs",
+              "ToolTip": "C:\\Users\\alunoinfo\\AppData\\Local\\Temp\\.vsdbgsrc\\b0c33b145e25e816ae5d236756249d04311c3dfe65dd92a3a1f5fa4bdeaa4b55\\_SslStream.cs",
+              "ViewState": "AgIAAB0CAAAAAAAAAAAiwCcCAAAFAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T11:06:50Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClassProduto.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Bd_02\\Bd_02\\ClassProduto.cs",
+              "RelativeDocumentMoniker": "Bd_02\\ClassProduto.cs",
+              "ToolTip": "D:\\2E\\DSS\\Bd_02\\Bd_02\\ClassProduto.cs",
+              "RelativeToolTip": "Bd_02\\ClassProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:45:20.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Bd_02\\Bd_02\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Bd_02\\ClassBanco.cs",
+              "ToolTip": "D:\\2E\\DSS\\Bd_02\\Bd_02\\ClassBanco.cs",
+              "RelativeToolTip": "Bd_02\\ClassBanco.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:44:59.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2E\\DSS\\Bd_02\\Bd_02\\Form1.cs",
+              "RelativeDocumentMoniker": "Bd_02\\Form1.cs",
+              "ToolTip": "D:\\2E\\DSS\\Bd_02\\Bd_02\\Form1.cs",
+              "RelativeToolTip": "Bd_02\\Form1.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:13:57.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\DSS\\Bd_02\\Bd_02\\Form1.cs",
+              "RelativeDocumentMoniker": "Bd_02\\Form1.cs",
+              "ToolTip": "D:\\2E\\DSS\\Bd_02\\Bd_02\\Form1.cs [Design]",
+              "RelativeToolTip": "Bd_02\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:13:41.396Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

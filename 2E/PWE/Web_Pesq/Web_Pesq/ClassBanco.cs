@@ -1,0 +1,53 @@
+﻿using MySql.Data.MySqlClient;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Web;
+
+namespace Web_Pesq
+{
+    public class ClassBanco
+    {
+        string conexao = "server=localhost;" +
+                         "user id=root;" +
+                         "password=master;" +
+                         "database=produtos;";
+
+        private MySqlConnection AbreBanco()
+        {
+            MySqlConnection ocon = new MySqlConnection(conexao);
+            ocon.Open();
+            return ocon;
+        }
+
+        private void FechaBanco(MySqlConnection ocon)
+        {
+            if (ocon.State == ConnectionState.Open)
+            {
+                ocon.Clone();
+            }
+
+        }
+
+        public MySqlDataReader RetornaDataSet(int codigo)
+        {
+            MySqlConnection ocon = new MySqlConnection(conexao);
+            MySqlCommand cmdcomando = new MySqlCommand();
+            try
+            {
+                ocon = AbreBanco();
+                MySqlCommand cmdComando = new MySqlCommand();
+                cmdComando.CommandType = CommandType.StoredProcedure;
+                cmdComando.CommandText = "Pesq_Produto";
+                cmdComando.Parameters.AddWithValue("@cod", codigo);
+                cmdComando.Connection = ocon;
+                return cmdComando.ExecuteReader();
+            }
+            catch (MySqlException ex)
+            {
+                throw ex;
+            }
+        }
+    }
+}

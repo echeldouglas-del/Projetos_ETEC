@@ -1,0 +1,20 @@
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.exe.config
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.exe
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.pdb
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.AssemblyReference.cache
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.Form1.resources
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.Properties.Resources.resources
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.GenerateResource.cache
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.CoreCompileInputs.cache
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.exe
+D:\Programação- Danilo\AULAS\DSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.pdb
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.exe.config
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.exe
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\bin\Debug\Win_ExemploAulaOnline.pdb
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.Form1.resources
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.Properties.Resources.resources
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.exe
+D:\2E\2EETIMDSS\Win_ExemploAulaOnline\Win_ExemploAulaOnline\obj\Debug\Win_ExemploAulaOnline.pdb

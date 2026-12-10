@@ -1,0 +1,23 @@
+Sistema banco de dados
+SGBD Workbench
+
+Link:
+
+Comandos da Linguagem SQL no MySql
+
+1-) Criar um banco de dados
+
+CREATE SCHEMA `banco01` ;
+
+2-) Criar tabela e colunas
+
+CREATE TABLE `banco01`.`tabela` (
+  `Numero` INT NOT NULL,
+  `Nome` VARCHAR(50) NOT NULL,
+  `Nascimento` DATE NOT NULL,
+  `Whatsapp` VARCHAR(16) NOT NULL,
+  PRIMARY KEY (`Numero`))
+ENGINE = InnoDB
+DEFAULT CHARACTER SET = utf8mb4
+COLLATE = utf8mb4_german2_ci;
+

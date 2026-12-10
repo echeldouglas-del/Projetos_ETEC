@@ -1,0 +1,58 @@
+
+1. **Tipos de Dados Numéricos Inteiros**  
+Os tipos inteiros são utilizados para armazenar números sem casas decimais. A escolha do tipo adequado depende do tamanho do número que será armazenado, já que cada tipo possui um intervalo específico e ocupa uma quantidade determinada de espaço em memória.  
+
+- **TINYINT** tem a função de armazenar números inteiros muito pequenos. O intervalo dele varia de -128 a 127, caso seja assinado, e de 0 a 255, se for não assinado (UNSIGNED). Ele ocupa 1 byte (8 bits) na memória.  
+- **SMALLINT** tem a função de armazenar valores um pouco maiores que o TINYINT. Seu intervalo é de -32.768 a 32.767 para valores assinados e de 0 a 65.535 para valores não assinados. Ele ocupa 2 bytes (16 bits).  
+- **MEDIUMINT** é útil para armazenar números de tamanho intermediário. Seu intervalo vai de -8.388.608 a 8.388.607 quando assinado e de 0 a 16.777.215 quando não assinado. Ele consome 3 bytes (24 bits).  
+- **INT (INTEGER)** é um dos tipos mais comuns, adequado para armazenar números inteiros médios e grandes. Seu intervalo para valores assinados vai de -2.147.483.648 a 2.147.483.647, enquanto os valores não assinados podem ir de 0 a 4.294.967.295. Esse tipo ocupa 4 bytes (32 bits).  
+- **BIGINT** tem a função de armazenar números inteiros extremamente grandes. Seu intervalo vai de -9.223.372.036.854.775.808 a 9.223.372.036.854.775.807, e, para números não assinados, de 0 a 18.446.744.073.709.551.615. Esse tipo ocupa 8 bytes (64 bits).  
+
+2. **Tipos de Dados Numéricos Decimais e de Ponto Flutuante**  
+Os tipos decimais e de ponto flutuante são utilizados para armazenar valores com casas decimais.  
+
+- **DECIMAL (NUMERIC)** é um tipo utilizado principalmente para cálculos financeiros, onde a precisão é essencial. Esse tipo permite definir um número total de dígitos e quantas casas decimais ele terá. Por exemplo, DECIMAL(10,2) pode armazenar números com até 10 dígitos, sendo 2 deles depois da vírgula. Ele ocupa 4 bytes + 1 byte para cada 2 dígitos armazenados.  
+- **FLOAT** é usado para armazenar números decimais com menor precisão, sendo mais eficiente em termos de espaço, mas com possibilidade de pequenos erros de arredondamento. O intervalo dele é aproximadamente de -340.000.000.000.000.000.000.000.000.000.000.000.000 a 340.000.000.000.000.000.000.000.000.000.000.000.000. Ele ocupa 4 bytes (32 bits).  
+- **DOUBLE (REAL)** é similar ao FLOAT, mas oferece maior precisão. O intervalo dele é aproximadamente de -1.800.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000 a 1.800.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000.000. Ele ocupa 8 bytes (64 bits).  
+
+3. **Tipos de Dados para Armazenamento de Texto**  
+Os tipos de dados textuais são utilizados para armazenar palavras, frases, textos longos e até mesmo arquivos JSON.  
+
+- **CHAR(N)** é usado para armazenar textos de tamanho fixo, ocupando sempre N bytes, independentemente do tamanho do conteúdo.  
+- **VARCHAR(N)** é usado para armazenar textos de tamanho variável, economizando espaço ao armazenar apenas os caracteres inseridos, junto com um pequeno cabeçalho que indica o tamanho do texto. Ele ocupa N + 1 bytes (ou N + 2 bytes caso o número de caracteres seja maior que 255).  
+- **TEXT** é utilizado para armazenar textos longos, possuindo diferentes variações:  
+  - **TINYTEXT** pode armazenar até 255 caracteres e ocupa 1 byte + tamanho do texto.  
+  - **TEXT** suporta até 65.535 caracteres, ocupando 2 bytes + tamanho do texto.  
+  - **MEDIUMTEXT** permite armazenar até 16.777.215 caracteres, consumindo 3 bytes + tamanho do texto.  
+  - **LONGTEXT** pode conter até 4.294.967.295 caracteres, utilizando 4 bytes + tamanho do texto.  
+- **JSON** é um tipo especial que permite armazenar dados estruturados no formato JSON, útil para aplicativos que trabalham com informações dinâmicas.  
+
+Além disso, existem tipos como **NCHAR** e **NVARCHAR**, que armazenam caracteres Unicode, úteis para suportar múltiplos idiomas, ocupando geralmente 2 bytes por caractere.  
+
+4. **Tipos de Dados para Datas e Horários**  
+Os bancos de dados frequentemente precisam armazenar informações relacionadas a datas e horários.  
+
+- **DATE** armazena apenas a data no formato YYYY-MM-DD. Ele ocupa 3 bytes.  
+- **DATETIME** armazena data e horário no formato YYYY-MM-DD HH:MM:SS, sem depender do fuso horário. Ele ocupa 8 bytes.  
+- **TIMESTAMP** também armazena data e horário, mas é ajustado automaticamente para o fuso horário do servidor. Ele ocupa 4 bytes.  
+- **TIME** é usado para armazenar apenas a hora, no formato HH:MM:SS. Ele ocupa 3 bytes.  
+- **YEAR** armazena apenas o ano, no formato YYYY, ocupando 1 byte.  
+
+5. **Tipos de Dados para Armazenamento Binário (Arquivos e Imagens)**  
+Os tipos binários são úteis para armazenar dados não textuais, como imagens, vídeos e outros arquivos.  
+
+- **BLOB (Binary Large Object)** é um tipo especial para armazenar grandes volumes de dados binários. Ele tem diferentes variações:  
+  - **TINYBLOB** pode armazenar até 255 bytes e ocupa 1 byte + tamanho dos dados.  
+  - **BLOB** armazena até 65.535 bytes, consumindo 2 bytes + tamanho dos dados.  
+  - **MEDIUMBLOB** pode conter até 16.777.215 bytes, utilizando 3 bytes + tamanho dos dados.  
+  - **LONGBLOB** permite armazenar até 4.294.967.295 bytes, usando 4 bytes + tamanho dos dados.  
+
+6. **Tipos de Dados Booleanos e Bit**  
+- **BOOLEAN** é utilizado para armazenar valores lógicos TRUE (1) ou FALSE (0). Ele ocupa 1 byte.  
+- **BIT(N)** é usado para armazenar valores binários, podendo variar de 1 a 8 bytes, dependendo do número de bits especificado.  
+
+7. **Tipos de Dados Especiais**  
+- **ENUM** é utilizado para armazenar uma lista de valores predefinidos, como ('pequeno', 'médio', 'grande'). Ele ocupa 1 ou 2 bytes, dependendo da quantidade de opções.  
+- **SET** permite armazenar múltiplos valores predefinidos dentro de uma mesma coluna, ocupando até 8 bytes.  
+- **GEOMETRY** é um tipo especial para armazenar coordenadas espaciais e dados geográficos, como pontos, polígonos e linhas.  
+

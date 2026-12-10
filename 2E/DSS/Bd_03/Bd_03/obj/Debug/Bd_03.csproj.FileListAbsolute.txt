@@ -1,0 +1,15 @@
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\Bd_03.exe.config
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\Bd_03.exe
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\Bd_03.pdb
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\System.Memory.dll
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\System.Numerics.Vectors.dll
+D:\2E\DSS\Bd_03\Bd_03\bin\Debug\System.Buffers.dll
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.csproj.AssemblyReference.cache
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.Form1.resources
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.Properties.Resources.resources
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.csproj.GenerateResource.cache
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.csproj.CoreCompileInputs.cache
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.csproj.Up2Date
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.exe
+D:\2E\DSS\Bd_03\Bd_03\obj\Debug\Bd_03.pdb

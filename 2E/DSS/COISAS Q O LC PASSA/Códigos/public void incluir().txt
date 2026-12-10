@@ -1,0 +1,58 @@
+public void incluir()
+        {
+            try
+            {
+                cp.Codigo = int.Parse(txtCodigo.Text);
+                objDados = bd.RetornaDataSet(cp.Codigo);
+
+                if (objDados.HasRows)
+                {
+                    MessageBox.Show("Produto já Cadastrado!!!",
+                                    "*** INCLUSÃO DE PRODUTOS ***",
+                                     MessageBoxButtons.OK,
+                                     MessageBoxIcon.Exclamation);
+                    this.cancelar();
+                    if (!objDados.IsClosed) { objDados.Close(); }
+                }
+                else
+                {
+                    cp.Produto = txtProd.Text;
+                    cp.Descricao = txtDesc.Text;
+                    cp.ValorProd = decimal.Parse(txtValor.Text);
+                    cp.Fornecedor = int.Parse(txtFor.Text);
+
+                    List<MySqlParameter> colParam = new List<MySqlParameter>();
+                    MySqlParameter pCodProd = new MySqlParameter("@Codigo", MySqlDbType.Int16);
+                    MySqlParameter pNomeProd = new MySqlParameter("@Nome", MySqlDbType.VarChar);
+                    MySqlParameter pDescProd = new MySqlParameter("@DescProd", MySqlDbType.VarChar);
+                    MySqlParameter pValor = new MySqlParameter("@Preco", MySqlDbType.Decimal);
+                    MySqlParameter pCodFor = new MySqlParameter("@CodFor", MySqlDbType.Int16);
+
+                    pCodProd.Value = cp.Codigo;
+                    pNomeProd.Value = cp.Produto;
+                    pDescProd.Value = cp.Descricao;
+                    pValor.Value = cp.ValorProd;
+                    pCodFor.Value = cp.Fornecedor;
+
+                    colParam.Add(pCodProd);
+                    colParam.Add(pNomeProd);
+                    colParam.Add(pDescProd);
+                    colParam.Add(pValor);
+                    colParam.Add(pCodFor);
+
+                    bd.ExecutaComandoIncluiParam(colParam);
+                    MessageBox.Show("Cadastro Realizado com Sucesso!!!",
+                    "*** CADASTRO DE PRODUTO ***",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+
+                    cp.LimparControles(this);
+                    txtCodigo.Focus();
+
+                }
+            }
+            catch (Exception erro)
+            {
+                throw erro;
+            }
+        }

@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2EETIMDSS\\Win_Exemplo01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|d:\\2eetimdss\\win_exemplo01\\win_exemplo01\\frmexemplo01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|solutionrelative:win_exemplo01\\frmexemplo01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|d:\\2eetimdss\\win_exemplo01\\win_exemplo01\\frmexemplo01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|solutionrelative:win_exemplo01\\frmexemplo01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|d:\\2eetimdss\\win_exemplo01\\win_exemplo01\\frmexemplo01.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EB91C58-4CE3-4601-B0B9-A63BEC0F3348}|Win_Exemplo01\\Win_Exemplo01.csproj|solutionrelative:win_exemplo01\\frmexemplo01.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmExemplo01.Designer.cs",
+              "DocumentMoniker": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.Designer.cs",
+              "RelativeDocumentMoniker": "Win_Exemplo01\\FrmExemplo01.Designer.cs",
+              "ToolTip": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.Designer.cs",
+              "RelativeToolTip": "Win_Exemplo01\\FrmExemplo01.Designer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T10:57:08.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmExemplo01.cs",
+              "DocumentMoniker": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.cs",
+              "RelativeDocumentMoniker": "Win_Exemplo01\\FrmExemplo01.cs",
+              "ToolTip": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.cs",
+              "RelativeToolTip": "Win_Exemplo01\\FrmExemplo01.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAArwC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T10:56:58.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmExemplo01.cs [Design]",
+              "DocumentMoniker": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.cs",
+              "RelativeDocumentMoniker": "Win_Exemplo01\\FrmExemplo01.cs",
+              "ToolTip": "D:\\2EETIMDSS\\Win_Exemplo01\\Win_Exemplo01\\FrmExemplo01.cs [Design]",
+              "RelativeToolTip": "Win_Exemplo01\\FrmExemplo01.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T10:56:35.458Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

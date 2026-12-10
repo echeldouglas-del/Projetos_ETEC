@@ -1,0 +1,10 @@
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\bin\Debug\Win_Picture.exe.config
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\bin\Debug\Win_Picture.exe
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\bin\Debug\Win_Picture.pdb
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.Form1.resources
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.Properties.Resources.resources
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.exe
+D:\2E\2EETIMDSS\Win_Picture\Win_Picture\obj\Debug\Win_Picture.pdb

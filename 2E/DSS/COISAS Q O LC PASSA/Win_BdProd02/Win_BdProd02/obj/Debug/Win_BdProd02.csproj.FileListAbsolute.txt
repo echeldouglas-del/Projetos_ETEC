@@ -1,0 +1,16 @@
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.FrmBdProd02.resources
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.Properties.Resources.resources
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.csproj.GenerateResource.cache
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\Win_BdProd02.exe.config
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\Win_BdProd02.exe
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\Win_BdProd02.pdb
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\MySql.Data.dll
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\bin\Debug\MySql.Data.xml
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdPr.DD33FF72.Up2Date
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.exe
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.pdb
+C:\Users\user\Desktop\LC\TRABALHO\BANCO DE DADOS\Win_BdProd02\Win_BdProd02\obj\Debug\Win_BdProd02.exe.config

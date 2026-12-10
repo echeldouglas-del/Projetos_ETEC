@@ -1,0 +1,5 @@
+D:\2E\DSS\Exerc1\Exerc1\obj\Debug\Exerc1.csproj.AssemblyReference.cache
+D:\2E\DSS\Exerc1\Exerc1\obj\Debug\Exerc1.Form1.resources
+D:\2E\DSS\Exerc1\Exerc1\obj\Debug\Exerc1.Properties.Resources.resources
+D:\2E\DSS\Exerc1\Exerc1\obj\Debug\Exerc1.csproj.GenerateResource.cache
+D:\2E\DSS\Exerc1\Exerc1\obj\Debug\Exerc1.csproj.CoreCompileInputs.cache

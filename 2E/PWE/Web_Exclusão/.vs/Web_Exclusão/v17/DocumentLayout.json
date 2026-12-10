@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|D:\\2E\\PWE\\Web_Exclus\u00E3o\\web_exclus\u00E3o\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|solutionrelative:web_exclus\u00E3o\\classbanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|D:\\2E\\PWE\\Web_Exclus\u00E3o\\web_exclus\u00E3o\\web_exclui.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|solutionrelative:web_exclus\u00E3o\\web_exclui.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|D:\\2E\\PWE\\Web_Exclus\u00E3o\\web_exclus\u00E3o\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|solutionrelative:web_exclus\u00E3o\\classproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|d:\\2e\\pwe\\web_exclus\u00E3o\\web_exclus\u00E3o\\web_exclui.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CD18A13-5E12-4835-9446-3390D0F8836F}|Web_Exclus\u00E3o\\Web_Exclus\u00E3o.csproj|solutionrelative:web_exclus\u00E3o\\web_exclui.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web_Exclui.aspx.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\Web_Exclui.aspx.cs",
+              "RelativeDocumentMoniker": "Web_Exclus\u00E3o\\Web_Exclui.aspx.cs",
+              "ToolTip": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\Web_Exclui.aspx.cs",
+              "RelativeToolTip": "Web_Exclus\u00E3o\\Web_Exclui.aspx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:19:33.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassBanco.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\ClassBanco.cs",
+              "RelativeDocumentMoniker": "Web_Exclus\u00E3o\\ClassBanco.cs",
+              "ToolTip": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\ClassBanco.cs",
+              "RelativeToolTip": "Web_Exclus\u00E3o\\ClassBanco.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAArwDEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:13:25.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassProduto.cs",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\ClassProduto.cs",
+              "RelativeDocumentMoniker": "Web_Exclus\u00E3o\\ClassProduto.cs",
+              "ToolTip": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\ClassProduto.cs",
+              "RelativeToolTip": "Web_Exclus\u00E3o\\ClassProduto.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T14:13:10.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web_Exclui.aspx",
+              "DocumentMoniker": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\Web_Exclui.aspx",
+              "RelativeDocumentMoniker": "Web_Exclus\u00E3o\\Web_Exclui.aspx",
+              "ToolTip": "D:\\2E\\PWE\\Web_Exclus\u00E3o\\Web_Exclus\u00E3o\\Web_Exclui.aspx",
+              "RelativeToolTip": "Web_Exclus\u00E3o\\Web_Exclui.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-01T14:05:43.9Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\MySql.Data.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\MySql.Data.xml
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+C:\Users\user\Desktop\LC\TRABALHO\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\2EPWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\MATERIAL PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+E:\ETEC - 2025\DADOS TRABALHO\2EETIMPWE\TRABALHO PWEII 02092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\2EBDII_PWEII\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TRABALHO PWEII 03092025\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll.config
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Web_BdProd02.pdb
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.exe.config
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csc.rsp
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.exe.config
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\csi.rsp
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Managed.Core.targets
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.AppContext.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Collections.Immutable.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Console.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Globalization.Calendars.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Http.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Net.Sockets.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Reflection.Metadata.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.ValueTuple.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XmlDocument.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.exe.config
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\vbc.rsp
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\roslyn\VBCSCompiler.exe.config
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Memory.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Threading.Tasks.Extensions.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Numerics.Vectors.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\System.Buffers.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.AssemblyReference.cache
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.csproj.CoreCompileInputs.cache
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdPr.630E05AF.Up2Date
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.dll
+D:\2E\PWE\APLICAÇÃO 2\Web_BdProd02\Web_BdProd02\obj\Debug\Web_BdProd02.pdb

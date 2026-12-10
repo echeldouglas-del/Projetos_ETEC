@@ -1,0 +1,17 @@
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\Win_Exclusão.exe.config
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\Win_Exclusão.exe
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\Win_Exclusão.pdb
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\MySql.Data.dll
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\System.Memory.dll
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\System.Numerics.Vectors.dll
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\System.Buffers.dll
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\bin\Debug\MySql.Data.xml
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.csproj.AssemblyReference.cache
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.Excluir.resources
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.Properties.Resources.resources
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.csproj.GenerateResource.cache
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.csproj.CoreCompileInputs.cache
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Excl.A3CB365A.Up2Date
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.exe
+D:\2E\DSS\Win_Exclusão\Win_Exclusão\obj\Debug\Win_Exclusão.pdb

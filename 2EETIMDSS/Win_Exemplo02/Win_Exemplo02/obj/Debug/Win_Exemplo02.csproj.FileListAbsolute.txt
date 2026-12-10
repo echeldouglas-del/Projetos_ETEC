@@ -1,0 +1,10 @@
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\bin\Debug\Win_Exemplo02.exe.config
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\bin\Debug\Win_Exemplo02.exe
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\bin\Debug\Win_Exemplo02.pdb
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.FrmWinExemplo02.resources
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.Properties.Resources.resources
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.exe
+D:\2E\2EETIMDSS\Win_Exemplo02\Win_Exemplo02\obj\Debug\Win_Exemplo02.pdb

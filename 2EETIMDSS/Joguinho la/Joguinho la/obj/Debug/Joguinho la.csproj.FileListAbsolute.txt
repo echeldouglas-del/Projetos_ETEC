@@ -1,0 +1,10 @@
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\bin\Debug\Joguinho la.exe.config
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\bin\Debug\Joguinho la.exe
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\bin\Debug\Joguinho la.pdb
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho la.csproj.AssemblyReference.cache
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho_la.Jogo_de_memoria.resources
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho_la.Properties.Resources.resources
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho la.csproj.GenerateResource.cache
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho la.csproj.CoreCompileInputs.cache
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho la.exe
+D:\2E\2EETIMDSS\Joguinho la\Joguinho la\obj\Debug\Joguinho la.pdb

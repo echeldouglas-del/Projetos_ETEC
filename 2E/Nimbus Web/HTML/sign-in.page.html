@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Cadastro</title>
+    <link rel="stylesheet" href="../CSS/sign-in.style.css">
+    <link rel="stylesheet" href="../CSS/sign-in.style.css">    <script>
+    (function() {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved ? saved : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') document.documentElement.className = 'dark';
+      } catch (e) {}
+    })();
+    </script>
+    <script src="../JS/sign-in.script.js" defer></script>
+</head>
+<body>
+    <div class="weather" aria-hidden="true">
+        <div class="rain"></div>
+    </div>
+    <div class="container">
+        <h1>Página de Cadastro</h1>
+        <form action="">
+            <input type="text" placeholder="Nome" class="input">
+            <input type="email" placeholder="Email" class="input">
+            <input type="password" placeholder="Senha" class="input">
+        </form>
+        <div class="actions">
+            <button class="btn btn-primary">Cadastrar</button>
+            <button class="btn btn-secondary" id="voltar">Voltar</button>
+        </div>
+    </div>
+</body>
+</html>

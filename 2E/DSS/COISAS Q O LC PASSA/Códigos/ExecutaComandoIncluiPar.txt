@@ -1,0 +1,23 @@
+public void ExecutaComandoIncluiParam(List<MySqlParameter>  colParam
+{
+    MySqlConnection ocon = new MySqlConnection();
+    MySqlCommand cmdComando = new MySqlCommand();
+    try
+    {
+        ocon = AbreBanco();
+        cmdComando.CommandType = CommandType.StoredProcedure;
+        cmdComando.CommandText = "Inclui_Dados";
+        cmdComando.Parameters.AddWithValue("@List<MySqlParameter>", colParam);
+        cmdComando.Connection = ocon;
+        cmdComando.Parameters.AddRange(colParam.ToArray());
+        cmdComando.ExecuteNonQuery();
+    }
+    catch (Exception ex)
+    {
+        throw ex;
+    }
+    finally
+    {
+        cmdComando.Parameters.Clear();
+    }
+}

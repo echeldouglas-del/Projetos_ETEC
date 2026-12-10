@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\2E\\2EETIMDSS\\Janela MDI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|D:\\2E\\2EETIMDSS\\Janela MDI\\janela mdi\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|D:\\2E\\2EETIMDSS\\Janela MDI\\janela mdi\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\inicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|d:\\2e\\2eetimdss\\janela mdi\\janela mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|d:\\2e\\2eetimdss\\janela mdi\\janela mdi\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|D:\\2E\\2EETIMDSS\\Janela MDI\\janela mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|d:\\2e\\2eetimdss\\janela mdi\\janela mdi\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FE5F40E-476E-4FF0-B681-BE395162EB94}|Janela MDI\\Janela MDI.csproj|solutionrelative:janela mdi\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form2.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Form2.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form2.cs*",
+              "RelativeToolTip": "Janela MDI\\Form2.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:53:13.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form1.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Form1.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form1.cs*",
+              "RelativeToolTip": "Janela MDI\\Form1.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:11:48.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form1.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Form1.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form1.cs [Design]*",
+              "RelativeToolTip": "Janela MDI\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:11:47.218Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Inicio.cs",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Inicio.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Inicio.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Inicio.cs*",
+              "RelativeToolTip": "Janela MDI\\Inicio.cs*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:06:14.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form2.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Form2.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Form2.cs [Design]*",
+              "RelativeToolTip": "Janela MDI\\Form2.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T11:43:59.413Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inicio.cs [Design]",
+              "DocumentMoniker": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Inicio.cs",
+              "RelativeDocumentMoniker": "Janela MDI\\Inicio.cs",
+              "ToolTip": "D:\\2E\\2EETIMDSS\\Janela MDI\\Janela MDI\\Inicio.cs [Design]*",
+              "RelativeToolTip": "Janela MDI\\Inicio.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:46:08.301Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+[
+	{
+		"codprod" : 1,
+		"nomeprod" : "CANETA AZUL",
+		"descprod" : "CANETA BIC AZUL",
+		"valor" : 5.85,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 2,
+		"nomeprod" : "CANETA VERMELHA",
+		"descprod" : "CANETA BIC VERMELHA",
+		"valor" : 4.50,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 3,
+		"nomeprod" : "CANETA VERDE",
+		"descprod" : "CANETA BIC VERDE",
+		"valor" : 4.50,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 4,
+		"nomeprod" : "CANETA PRETA",
+		"descprod" : "CANETA BIC PRETA",
+		"valor" : 4.50,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 5,
+		"nomeprod" : "MARCADOR TEXTO",
+		"descprod" : "MARCADOR TEXTO AZUL",
+		"valor" : 5.55,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 6,
+		"nomeprod" : "MARCADOR TEXO",
+		"descprod" : "MARCADOR TEXTO AMARELO",
+		"valor" : 5.55,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 7,
+		"nomeprod" : "SULFITE A4",
+		"descprod" : "PACOTE C/500 FLS",
+		"valor" : 14.55,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 8,
+		"nomeprod" : "SULFITE A3",
+		"descprod" : "PACOTE C500",
+		"valor" : 17.67,
+		"codfor" : 3
+	},
+	{
+		"codprod" : 9,
+		"nomeprod" : "PINCEL PILOT",
+		"descprod" : "PINCEL P QUADRO BRANCO AZUL",
+		"valor" : 5.55,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 10,
+		"nomeprod" : "PINCEL PILOT",
+		"descprod" : "PINCEL P QUADRO BRANCO PRETO",
+		"valor" : 5.55,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 11,
+		"nomeprod" : "PINCEL PILOT",
+		"descprod" : "PINCEL P QUADRO BRANCO VERMELHO",
+		"valor" : 5.55,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 12,
+		"nomeprod" : "PINCEL PILOT",
+		"descprod" : "PINCEL P QUADRO BRANCO VERDE",
+		"valor" : 5.55,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 13,
+		"nomeprod" : "RECARGA PINCEL",
+		"descprod" : "RECARGA PINCEL AZUL",
+		"valor" : 4.00,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 14,
+		"nomeprod" : "RECARGA PINCEL",
+		"descprod" : "RECARGA PINCEL PRETO",
+		"valor" : 4.00,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 15,
+		"nomeprod" : "RECARGA PINCEL",
+		"descprod" : "RECARGA PINCEL VERMELHO",
+		"valor" : 4.00,
+		"codfor" : 4
+	},
+	{
+		"codprod" : 16,
+		"nomeprod" : "PAPEL CANSON",
+		"descprod" : "PAPEL CANSON A4 AMARELO",
+		"valor" : 8.55,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 17,
+		"nomeprod" : "PAPEL CANSON ",
+		"descprod" : "PAPEL CANSON A4 BRANCO",
+		"valor" : 8.55,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 18,
+		"nomeprod" : "PAPEL CANSON",
+		"descprod" : "PAPEL CANSON A3",
+		"valor" : 13.55,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 60,
+		"nomeprod" : "PLÁSTICO PARA FICHÁRIO",
+		"descprod" : "PACOTE COM 100 UNIDADES",
+		"valor" : 15.65,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 61,
+		"nomeprod" : "MARCADOR DE TEXTO",
+		"descprod" : "MARCADOR DE TEXTO AMARELO",
+		"valor" : 7.80,
+		"codfor" : 3
+	},
+	{
+		"codprod" : 62,
+		"nomeprod" : "RÉGUA DESETEC",
+		"descprod" : "RÉGUA DESETEC 30CM",
+		"valor" : 8.50,
+		"codfor" : 1
+	},
+	{
+		"codprod" : 63,
+		"nomeprod" : "APAGADOR",
+		"descprod" : "APAGADOR PARA QUADRO BRANCO",
+		"valor" : 8.55,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 100,
+		"nomeprod" : "TESTE",
+		"descprod" : "TESTANDO",
+		"valor" : 105.45,
+		"codfor" : 2
+	},
+	{
+		"codprod" : 200,
+		"nomeprod" : "XXXXXXXXXXXXXXXXXXXXXX",
+		"descprod" : "ZZZZZZZZ",
+		"valor" : 999.99,
+		"codfor" : 5
+	}
+]
